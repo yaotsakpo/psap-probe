@@ -1,4 +1,4 @@
-import { emptyStore, mint, operative, type Capability, type ChannelContext } from "../../../src/authority";
+import { emptyStore, mint, operative, type Capability, type ChannelContext } from "../vendor/psap/authority";
 import { flattenArgs, labelSource } from "./trace";
 import type { ArgVerdict, CallVerdict, ReadEvent, RiskyEvent, Source } from "./types";
 

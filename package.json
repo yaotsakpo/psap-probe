@@ -1,15 +1,49 @@
 {
   "name": "psap-probe",
   "version": "0.1.0",
-  "description": "Pen-test an MCP agent for prompt injection and see where each risky value came from.",
-  "type": "module",
+  "description": "Test your AI agent for prompt injection through MCP tools, and see which text decided each risky action.",
+  "keywords": [
+    "prompt-injection",
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "agent-security",
+    "llm-security",
+    "red-team",
+    "security-testing",
+    "claude-code",
+    "provenance",
+    "psap"
+  ],
+  "homepage": "https://github.com/yaotsakpo/psap-probe#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yaotsakpo/psap-probe.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yaotsakpo/psap-probe/issues"
+  },
   "license": "Apache-2.0",
-  "bin": { "psap-probe": "./bin/psap-probe.mjs" },
-  "scripts": { "test": "vitest run", "probe": "tsx src/cli.ts" },
+  "author": "Yao Tsakpo",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "psap-probe": "./bin/psap-probe.mjs"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "probe": "tsx src/cli.ts"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.0",
     "tsx": "^4.19.2",
     "yaml": "^2.6.1"
   },
-  "devDependencies": { "typescript": "^5.7.2", "vitest": "^2.1.8", "@types/node": "^22.10.0" }
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8",
+    "@types/node": "^22.10.0"
+  }
 }

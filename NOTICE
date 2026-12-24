@@ -1,0 +1,8 @@
+psap-probe
+Copyright 2026 Yao Tsakpo
+
+Includes the PSAP core (vendor/psap), from https://github.com/yaotsakpo/PSAP,
+Apache License 2.0. PSAP originated as the Inbin Context Protocol (ICP),
+inbin.dev. Its authority-derivation and conflict-resolution mechanisms are
+the subject of a pending United States provisional patent application. This
+NOTICE is informational and grants no rights beyond the Apache License 2.0.

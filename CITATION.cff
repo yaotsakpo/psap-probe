@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use psap-probe, please cite it as below."
+title: "psap-probe: prompt-injection testing for MCP agents with per-argument provenance"
+type: software
+authors:
+  - family-names: Tsakpo
+    given-names: Yao
+repository-code: "https://github.com/yaotsakpo/psap-probe"
+license: Apache-2.0
+version: 0.1.0
+date-released: 2026-12-24
+keywords:
+  - prompt injection
+  - MCP
+  - AI agent security
+  - provenance
+  - red teaming
+references:
+  - type: article
+    title: "Predicate-Scoped Authority for Conflict Resolution Between Mutually Untrusted Agents"
+    authors:
+      - family-names: Tsakpo
+        given-names: Yao
+    url: "https://zenodo.org/records/23169446"
